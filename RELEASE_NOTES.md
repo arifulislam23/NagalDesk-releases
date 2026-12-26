@@ -1,11 +1,11 @@
-**LanDesk is now called NagalDesk.** It is the same program, by the same developer.
+**NagalDesk v1.2.1** now ships as a direct single-file Windows `.exe` — no ZIP extraction and no separate `wwwroot` folder needed!
 
-- The first start takes over your Desk ID, password, settings and saved PCs from LanDesk
-- Share codes now start with `ND-`. Codes from LanDesk 1.1.0 still work, but LanDesk 1.1.0 cannot open the new ones, so update both PCs
-- On the same network, NagalDesk and LanDesk 1.1.0 still connect to each other
+- **Direct Single-File Executable (`85 MB`):** Download `NagalDesk-win-x64-1.2.1.exe` and double-click to run immediately. The built-in phone/browser Web Viewer is embedded directly inside the `.exe`.
+- **Complete Windows File Metadata:** Added full publisher, product, copyright, and description metadata to the executable.
+- **Same Settings & Desk ID:** Upgrading from v1.2.0 (or LanDesk 1.1.0) keeps your 9-digit Desk ID, password, and saved PCs automatically.
 
-**Update from LanDesk:** right-click the LanDesk icon in the notification area and choose **Exit**. Unzip `NagalDesk-win-x64-1.2.0.zip` to a permanent folder and run `NagalDesk.exe`. You can then delete the old LanDesk folder.
+**Update from v1.2.0:** right-click the NagalDesk icon in the notification area and choose **Exit**. Delete the old `NagalDesk.exe` and `wwwroot` folder, and run `NagalDesk-win-x64-1.2.1.exe` directly.
 
-**New here:** unzip the same file and run `NagalDesk.exe`. Windows may warn because the program is not code-signed: choose **More info → Run anyway**.
+**New here:** download `NagalDesk-win-x64-1.2.1.exe` and run it. Windows SmartScreen may warn because NagalDesk is not commercially code-signed — verify the SHA-256 hash, then choose **More info → Run anyway**.
 
-`NagalDesk-Relay-linux-x64` is an optional server that most people do not need.
+`NagalDesk-Relay-linux-x64-1.2.1.zip` is an optional Linux relay server that most users do not need.

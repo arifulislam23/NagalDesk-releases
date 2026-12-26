@@ -3,24 +3,24 @@
 **NagalDesk** (নাগালডেস্ক) is a free, portable remote desktop application for **Windows 10 and Windows 11 (64-bit)**. Control a Windows PC from another Windows PC, or from a web browser on Android, iPhone, macOS, or Linux — with no account, no installer, and no commercial-use limits.
 
 - **Official Website & Guides:** [https://nagaldesk.ferotech.bd](https://nagaldesk.ferotech.bd)
-- **Latest Release:** [Download NagalDesk v1.2.0](https://github.com/arifulislam23/NagalDesk-releases/releases/latest)
+- **Latest Release:** [Download NagalDesk v1.2.1](https://github.com/arifulislam23/NagalDesk-releases/releases/latest)
 - **Compare vs AnyDesk & TeamViewer:** [https://nagaldesk.ferotech.bd/anydesk-alternative](https://nagaldesk.ferotech.bd/anydesk-alternative)
 
 ---
 
-## Downloads (v1.2.0)
+## Downloads (v1.2.1)
 
 | Package | Platform | Size | Direct Download | SHA-256 |
 | --- | --- | --- | --- | --- |
-| **NagalDesk Desktop** | Windows 10 & 11 (64-bit) | 79 MB | [NagalDesk-win-x64-1.2.0.zip](https://github.com/arifulislam23/NagalDesk-releases/releases/download/v1.2.0/NagalDesk-win-x64-1.2.0.zip) | `e65c2d04e0f7188ae4f676f64ac0bc07976bcb8852338df7fead59e61c88c899` |
-| **Optional Relay Server** | Linux (x64) | 46 MB | [NagalDesk-Relay-linux-x64-1.2.0.zip](https://github.com/arifulislam23/NagalDesk-releases/releases/download/v1.2.0/NagalDesk-Relay-linux-x64-1.2.0.zip) | `70151a96055b8ef1e2170c6750fc2bdc5ab310cf71c0f0b903b4da6239e0e753` |
+| **NagalDesk Desktop** | Windows 10 & 11 (64-bit) | 85 MB | [NagalDesk-win-x64-1.2.1.exe](https://github.com/arifulislam23/NagalDesk-releases/releases/download/v1.2.1/NagalDesk-win-x64-1.2.1.exe) | `6a3671815184ea181df5ce8e5d49663e4526fb744b6b687ea3b7cfb7fe119127` |
+| **Optional Relay Server** | Linux (x64) | 46 MB | [NagalDesk-Relay-linux-x64-1.2.1.zip](https://github.com/arifulislam23/NagalDesk-releases/releases/download/v1.2.1/NagalDesk-Relay-linux-x64-1.2.1.zip) | `c866c2234d1331cc9071727618b5e45809042cf408a415b0e8fc729bd33518c5` |
 
 ---
 
 ## Install & Run
 
-1. Download `NagalDesk-win-x64-1.2.0.zip` and unzip it to a permanent folder.
-2. Run `NagalDesk.exe`. Windows SmartScreen may warn because the program is not commercially code-signed: verify the SHA-256 hash below, then choose **More info → Run anyway**.
+1. Download `NagalDesk-win-x64-1.2.1.exe` (single portable executable — no ZIP or extra folders) and place it in a permanent folder.
+2. Double-click to run. Windows SmartScreen may warn because the program is not commercially code-signed: verify the SHA-256 hash below, then choose **More info → Run anyway**.
 3. Click **Firewall** in NagalDesk once so other PCs on your network can connect.
 
 ---
@@ -50,14 +50,14 @@
 
 ## Update
 
-Exit NagalDesk (right-click its notification area icon → **Exit**) and unzip the new version over the old folder. Your Desk ID, settings, and saved PCs are kept.
+Exit NagalDesk (right-click its notification area icon → **Exit**) and open the new file. You can then delete the old one. Your Desk ID, settings, and saved PCs are kept.
 
 ## Verify a Download (SHA-256)
 
-Each zip includes a `.sha256` file. In PowerShell, verify your download with:
+Each download has a `.sha256` file. In PowerShell, verify your download with:
 
 ```powershell
-Get-FileHash .\NagalDesk-win-x64-1.2.0.zip
+Get-FileHash .\NagalDesk-win-x64-1.2.1.exe
 ```
 
 ---
