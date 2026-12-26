@@ -15,6 +15,8 @@
 | **NagalDesk Desktop** | Windows 10 & 11 (64-bit) | 85 MB | [NagalDesk-win-x64-1.2.1.exe](https://github.com/arifulislam23/NagalDesk-releases/releases/download/v1.2.1/NagalDesk-win-x64-1.2.1.exe) | `6a3671815184ea181df5ce8e5d49663e4526fb744b6b687ea3b7cfb7fe119127` |
 | **Optional Relay Server** | Linux (x64) | 46 MB | [NagalDesk-Relay-linux-x64-1.2.1.zip](https://github.com/arifulislam23/NagalDesk-releases/releases/download/v1.2.1/NagalDesk-Relay-linux-x64-1.2.1.zip) | `c866c2234d1331cc9071727618b5e45809042cf408a415b0e8fc729bd33518c5` |
 
+- **VirusTotal Scan (v1.2.1):** **0 / 69** security vendors flagged this file — [View live VirusTotal report](https://www.virustotal.com/gui/file/6a3671815184ea181df5ce8e5d49663e4526fb744b6b687ea3b7cfb7fe119127)
+
 ---
 
 ## Install & Run
