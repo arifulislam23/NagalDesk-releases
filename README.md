@@ -4,6 +4,8 @@ A free remote desktop for Windows. Control a PC from another PC, or from a brows
 
 **[Download the latest version](https://github.com/arifulislam23/NagalDesk-releases/releases/latest)** (Windows 10 / 11, 64-bit)
 
+Website and guides: **[nagaldesk.ferotech.bd](https://nagaldesk.ferotech.bd/)**
+
 ## Install
 
 1. Download `NagalDesk-win-x64-<version>.zip` and unzip it to a permanent folder.
