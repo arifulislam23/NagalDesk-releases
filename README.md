@@ -1,9 +1,14 @@
 # NagalDesk — Free Remote Desktop for Windows
 
+[![Get it from Microsoft](https://img.shields.io/badge/Microsoft%20Store-Get%20NagalDesk-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9MVX7DNT7WWT)
+[![Website](https://img.shields.io/badge/Website-nagaldesk.ferotech.bd-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nagaldesk.ferotech.bd)
+[![Latest Release](https://img.shields.io/badge/GitHub-Latest%20Portable%20.exe-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arifulislam23/NagalDesk-releases/releases/latest)
+
 **NagalDesk** (নাগালডেস্ক) is a free, portable remote desktop application for **Windows 10 and Windows 11 (64-bit)**. Control a Windows PC from another Windows PC, or from a web browser on Android, iPhone, macOS, or Linux — with no account, no installer, and no commercial-use limits.
 
+- **Microsoft Store (Microsoft-signed, no SmartScreen warning):** [Get NagalDesk on Microsoft Store](https://apps.microsoft.com/detail/9MVX7DNT7WWT)
 - **Official Website & Guides:** [https://nagaldesk.ferotech.bd](https://nagaldesk.ferotech.bd)
-- **Latest Release:** [Download NagalDesk v1.2.2](https://github.com/arifulislam23/NagalDesk-releases/releases/latest)
+- **Latest Release:** [Download NagalDesk](https://github.com/arifulislam23/NagalDesk-releases/releases/latest)
 - **Compare vs AnyDesk & TeamViewer:** [https://nagaldesk.ferotech.bd/anydesk-alternative](https://nagaldesk.ferotech.bd/anydesk-alternative)
 
 ---
