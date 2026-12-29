@@ -13,5 +13,5 @@
 **Portable Update:** right-click the NagalDesk icon in the notification area and choose **Exit**, then open `NagalDesk-win-x64-1.5.0.exe`. Your Desk ID, password, Address Book, and shared ports are kept.
 
 **Verify SHA-256:**
-- `NagalDesk-win-x64-1.5.0.exe`: `df480eb68f801cbae293bf279ae17be6bc56d71e6d187047a974199e2270b8f2`
-- `NagalDesk-Relay-linux-x64-1.5.0.zip`: `7563c3315af3db16b05f4e08b2015293435c73f0e4db27bfae26b5b05453df7b`
+- $140e4ad62c3ce5da8f55f832700be6513dc8002e6301a1a471485f096b243d0f3`
+- `NagalDesk-Relay-linux-x64-1.5.0.zip`: `bea0e3e5e2e3f5572853d6cf50ba3ec922fa0fcc262f00b5b889edfab9300e40`
